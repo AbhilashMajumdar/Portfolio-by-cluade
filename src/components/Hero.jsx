@@ -79,8 +79,8 @@ export default function Hero() {
         <div className={styles.stats}>
           {[
             { value: '3.5+', label: 'Years Experience' },
-            { value: '50+', label: 'User Stories' },
-            { value: '150+', label: 'Bugs Resolved' },
+            { value: '100+', label: 'User Stories' },
+            { value: '250+', label: 'Bugs Resolved' },
           ].map(({ value, label }) => (
             <div key={label} className={styles.stat}>
               <span className={styles.statValue}>{value}</span>
